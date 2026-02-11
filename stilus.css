@@ -1,0 +1,84 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(243, 235, 200);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+main{
+    background-color: rgb(219, 219, 219);
+    margin: auto;
+    max-width: 1000px;
+}
+header{
+    border: 10px solid rgb(122, 180, 122);
+    background-color: rgb(122, 180, 122);
+    border-radius: 5%;
+    margin: 15px;
+    text-align: center;
+    padding: 5px;
+}
+h1{
+    color: aliceblue;
+    font-size: 30px;
+}
+a{
+    color: aliceblue;
+    font-size: 15px;
+    text-decoration: none;
+    margin: 5px;
+}
+img{
+    width: 100%;
+}
+article{
+    background-color: aliceblue;
+    margin: 15px;
+    padding: 5px;
+}
+h2{
+    font-size: 25px;
+}
+p{
+    font-size: 15px;
+}
+.viz{
+    background-color: rgb(219, 219, 219);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap: 15px;
+    margin: 15px;
+}
+.vizek{
+    background-color: aliceblue;
+    padding: 10px;
+}
+#duna{
+    text-align: center;
+}
+#tisza{
+    text-align: center;
+}
+#balaton{
+    text-align: center;
+}
+#velence{
+    text-align: center;
+}
+.szoveg{
+    text-align: center;
+}
+footer{
+    margin: 15px;
+    text-align: right;
+}
+#nev{
+    font-size: 20px;
+    font-style: italic;
+}
+@media screen and (max-width: 600px) {
+    .viz{
+   grid-template-columns: 1fr;
+}
+    
+}
